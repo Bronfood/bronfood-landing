@@ -4,8 +4,10 @@ import { Separator } from "@/components/ui/separator"
 const legalLinks = [
   { label: "Публичная оферта", href: "/landing/Bronfood_Oferta.docx" },
   { label: "Публичная оферта для заведений-партнёров", href: "/landing/Bronfood_Oferta_Catering.docx" },
+  { label: "Согласие на сбор и обработку персональных данных", href: "/landing/Consent_To_The_Collection_And_Processing_Of_Personal_Data.pdf" },
   { label: "Пользовательское соглашение", href: "/landing/Bronfood_User_Agreement.docx" },
   { label: "Политика конфиденциальности", href: "/landing/Bronfood_Privacy_Policy.docx" },
+  { label: "Политика отмены заказа", href: "/landing/Cancellation_Policy.pdf" },
   { label: "Правила возврата", href: "#refund-rules" },
 ]
 
